@@ -1,0 +1,55 @@
+Python
+
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual Environment
+
+.venv/
+venv/
+env/
+ENV/
+
+IDE
+
+.vscode/
+.idea/
+
+Jupyter
+
+.ipynb_checkpoints/
+
+OS
+
+.DS_Store
+Thumbs.db
+
+Python packaging
+
+build/
+dist/
+*.egg-info/
+
+Logs
+
+*.log
+
+Environment Variables
+
+.env
+
+Generated Results
+
+result/.png
+result/.csv
+
+KoNLPy Temporary Files
+
+*.tmp
+
+PyTorch
+
+*.pt
+*.pth
+*.ckpt
